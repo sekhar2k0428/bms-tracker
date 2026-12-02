@@ -271,87 +271,6 @@
         "price": "295.00",
         "status": "0"
       },
-      "AMB Cinemas: Gachibowli|20261220|122567|PLATINUM": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "10:05 AM",
-        "date": "20261220",
-        "screen": "HDR BY BARCO",
-        "cat": "PLATINUM",
-        "price": "350.00",
-        "status": "0"
-      },
-      "AMB Cinemas: Gachibowli|20261220|122567|GOLD": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "10:05 AM",
-        "date": "20261220",
-        "screen": "HDR BY BARCO",
-        "cat": "GOLD",
-        "price": "295.00",
-        "status": "0"
-      },
-      "AMB Cinemas: Gachibowli|20261220|122567|LOUNGERS": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "10:05 AM",
-        "date": "20261220",
-        "screen": "HDR BY BARCO",
-        "cat": "LOUNGERS",
-        "price": "295.00",
-        "status": "0"
-      },
-      "AMB Cinemas: Gachibowli|20261220|122918|PLATINUM": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "01:15 PM",
-        "date": "20261220",
-        "screen": "HDR BY BARCO",
-        "cat": "PLATINUM",
-        "price": "350.00",
-        "status": "0"
-      },
-      "AMB Cinemas: Gachibowli|20261220|122918|GOLD": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "01:15 PM",
-        "date": "20261220",
-        "screen": "HDR BY BARCO",
-        "cat": "GOLD",
-        "price": "295.00",
-        "status": "0"
-      },
-      "AMB Cinemas: Gachibowli|20261220|122918|LOUNGERS": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "01:15 PM",
-        "date": "20261220",
-        "screen": "HDR BY BARCO",
-        "cat": "LOUNGERS",
-        "price": "295.00",
-        "status": "0"
-      },
-      "AMB Cinemas: Gachibowli|20261220|122568|PLATINUM": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "07:40 PM",
-        "date": "20261220",
-        "screen": "HDR BY BARCO",
-        "cat": "PLATINUM",
-        "price": "350.00",
-        "status": "0"
-      },
-      "AMB Cinemas: Gachibowli|20261220|122568|GOLD": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "07:40 PM",
-        "date": "20261220",
-        "screen": "HDR BY BARCO",
-        "cat": "GOLD",
-        "price": "295.00",
-        "status": "0"
-      },
-      "AMB Cinemas: Gachibowli|20261220|122568|LOUNGERS": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "07:40 PM",
-        "date": "20261220",
-        "screen": "HDR BY BARCO",
-        "cat": "LOUNGERS",
-        "price": "295.00",
-        "status": "0"
-      },
       "AMB Cinemas: Gachibowli|20261221|123564|PLATINUM": {
         "venue": "AMB Cinemas: Gachibowli",
         "time": "10:05 AM",
@@ -436,8 +355,8 @@
     },
     "dates": {
       "20261217": "AVAILABLE",
-      "20261218": "BOOKABLE",
-      "20261219": "AVAILABLE",
+      "20261218": "AVAILABLE",
+      "20261219": "BOOKABLE",
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "AVAILABLE",
@@ -449,8 +368,8 @@
     "shows": {},
     "dates": {
       "20261217": "AVAILABLE",
-      "20261218": "BOOKABLE",
-      "20261219": "AVAILABLE",
+      "20261218": "AVAILABLE",
+      "20261219": "BOOKABLE",
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "AVAILABLE",
@@ -616,8 +535,8 @@
     },
     "dates": {
       "20261217": "AVAILABLE",
-      "20261218": "BOOKABLE",
-      "20261219": "AVAILABLE",
+      "20261218": "AVAILABLE",
+      "20261219": "BOOKABLE",
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "AVAILABLE",
