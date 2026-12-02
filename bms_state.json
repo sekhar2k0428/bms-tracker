@@ -351,93 +351,12 @@
         "cat": "LOUNGERS",
         "price": "295.00",
         "status": "0"
-      },
-      "AMB Cinemas: Gachibowli|20261221|123564|PLATINUM": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "10:05 AM",
-        "date": "20261221",
-        "screen": "HDR BY BARCO",
-        "cat": "PLATINUM",
-        "price": "350.00",
-        "status": "0"
-      },
-      "AMB Cinemas: Gachibowli|20261221|123564|GOLD": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "10:05 AM",
-        "date": "20261221",
-        "screen": "HDR BY BARCO",
-        "cat": "GOLD",
-        "price": "295.00",
-        "status": "2"
-      },
-      "AMB Cinemas: Gachibowli|20261221|123564|LOUNGERS": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "10:05 AM",
-        "date": "20261221",
-        "screen": "HDR BY BARCO",
-        "cat": "LOUNGERS",
-        "price": "295.00",
-        "status": "3"
-      },
-      "AMB Cinemas: Gachibowli|20261221|123565|PLATINUM": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "01:15 PM",
-        "date": "20261221",
-        "screen": "HDR BY BARCO",
-        "cat": "PLATINUM",
-        "price": "350.00",
-        "status": "0"
-      },
-      "AMB Cinemas: Gachibowli|20261221|123565|GOLD": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "01:15 PM",
-        "date": "20261221",
-        "screen": "HDR BY BARCO",
-        "cat": "GOLD",
-        "price": "295.00",
-        "status": "2"
-      },
-      "AMB Cinemas: Gachibowli|20261221|123565|LOUNGERS": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "01:15 PM",
-        "date": "20261221",
-        "screen": "HDR BY BARCO",
-        "cat": "LOUNGERS",
-        "price": "295.00",
-        "status": "3"
-      },
-      "AMB Cinemas: Gachibowli|20261221|123567|PLATINUM": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "07:40 PM",
-        "date": "20261221",
-        "screen": "HDR BY BARCO",
-        "cat": "PLATINUM",
-        "price": "350.00",
-        "status": "0"
-      },
-      "AMB Cinemas: Gachibowli|20261221|123567|GOLD": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "07:40 PM",
-        "date": "20261221",
-        "screen": "HDR BY BARCO",
-        "cat": "GOLD",
-        "price": "295.00",
-        "status": "2"
-      },
-      "AMB Cinemas: Gachibowli|20261221|123567|LOUNGERS": {
-        "venue": "AMB Cinemas: Gachibowli",
-        "time": "07:40 PM",
-        "date": "20261221",
-        "screen": "HDR BY BARCO",
-        "cat": "LOUNGERS",
-        "price": "295.00",
-        "status": "3"
       }
     },
     "dates": {
       "20261217": "AVAILABLE",
-      "20261218": "BOOKABLE",
-      "20261219": "AVAILABLE",
+      "20261218": "AVAILABLE",
+      "20261219": "BOOKABLE",
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "AVAILABLE",
@@ -449,8 +368,8 @@
     "shows": {},
     "dates": {
       "20261217": "AVAILABLE",
-      "20261218": "BOOKABLE",
-      "20261219": "AVAILABLE",
+      "20261218": "AVAILABLE",
+      "20261219": "BOOKABLE",
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "AVAILABLE",
@@ -532,24 +451,6 @@
         "price": "325.00",
         "status": "0"
       },
-      "Prasads Multiplex: Hyderabad|20261218|259256|GOLD + 3D GlassL": {
-        "venue": "Prasads Multiplex: Hyderabad",
-        "time": "08:00 AM",
-        "date": "20261218",
-        "screen": "Infinity Vision 3D/PCX Screen",
-        "cat": "GOLD + 3D GlassL",
-        "price": "400.00",
-        "status": "0"
-      },
-      "Prasads Multiplex: Hyderabad|20261218|259477| EXECUTIVE + 3D Glass": {
-        "venue": "Prasads Multiplex: Hyderabad",
-        "time": "08:00 AM",
-        "date": "20261218",
-        "screen": "Infinity Vision 3D",
-        "cat": " EXECUTIVE + 3D Glass",
-        "price": "325.00",
-        "status": "1"
-      },
       "Prasads Multiplex: Hyderabad|20261219|259424|GOLD + 3D GlassL": {
         "venue": "Prasads Multiplex: Hyderabad",
         "time": "08:00 AM",
@@ -563,24 +464,6 @@
         "venue": "Prasads Multiplex: Hyderabad",
         "time": "08:00 AM",
         "date": "20261219",
-        "screen": "Infinity Vision 3D",
-        "cat": " EXECUTIVE + 3D Glass",
-        "price": "325.00",
-        "status": "1"
-      },
-      "Prasads Multiplex: Hyderabad|20261220|259430|GOLD + 3D GlassL": {
-        "venue": "Prasads Multiplex: Hyderabad",
-        "time": "08:00 AM",
-        "date": "20261220",
-        "screen": "Infinity Vision 3D/PCX Screen",
-        "cat": "GOLD + 3D GlassL",
-        "price": "400.00",
-        "status": "0"
-      },
-      "Prasads Multiplex: Hyderabad|20261220|259479| EXECUTIVE + 3D Glass": {
-        "venue": "Prasads Multiplex: Hyderabad",
-        "time": "08:00 AM",
-        "date": "20261220",
         "screen": "Infinity Vision 3D",
         "cat": " EXECUTIVE + 3D Glass",
         "price": "325.00",
@@ -616,8 +499,8 @@
     },
     "dates": {
       "20261217": "AVAILABLE",
-      "20261218": "BOOKABLE",
-      "20261219": "AVAILABLE",
+      "20261218": "AVAILABLE",
+      "20261219": "BOOKABLE",
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "AVAILABLE",
