@@ -441,8 +441,7 @@
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "AVAILABLE",
-      "20261223": "AVAILABLE",
-      "20261224": "NOT_OPEN"
+      "20261223": "BOOKABLE"
     },
     "initialized": true
   },
@@ -455,8 +454,7 @@
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "AVAILABLE",
-      "20261223": "AVAILABLE",
-      "20261224": "NOT_OPEN"
+      "20261223": "BOOKABLE"
     },
     "initialized": true
   },
@@ -623,8 +621,7 @@
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "AVAILABLE",
-      "20261223": "AVAILABLE",
-      "20261224": "NOT_OPEN"
+      "20261223": "BOOKABLE"
     },
     "initialized": true
   }
