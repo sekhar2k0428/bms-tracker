@@ -631,6 +631,15 @@
         "price": "400.00",
         "status": "1"
       },
+      "Prasads Multiplex: Hyderabad|20261221|259945| EXECUTIVE + 3D Glass": {
+        "venue": "Prasads Multiplex: Hyderabad",
+        "time": "08:00 AM",
+        "date": "20261221",
+        "screen": "Infinity Vision 3D",
+        "cat": " EXECUTIVE + 3D Glass",
+        "price": "325.00",
+        "status": "3"
+      },
       "Prasads Multiplex: Hyderabad|20261222|259647|GOLD + 3D GlassL": {
         "venue": "Prasads Multiplex: Hyderabad",
         "time": "08:00 AM",
@@ -640,6 +649,15 @@
         "price": "400.00",
         "status": "1"
       },
+      "Prasads Multiplex: Hyderabad|20261222|259946| EXECUTIVE + 3D Glass": {
+        "venue": "Prasads Multiplex: Hyderabad",
+        "time": "08:00 AM",
+        "date": "20261222",
+        "screen": "Infinity Vision 3D",
+        "cat": " EXECUTIVE + 3D Glass",
+        "price": "325.00",
+        "status": "3"
+      },
       "Prasads Multiplex: Hyderabad|20261223|259653|GOLD + 3D GlassL": {
         "venue": "Prasads Multiplex: Hyderabad",
         "time": "08:00 AM",
@@ -648,6 +666,15 @@
         "cat": "GOLD + 3D GlassL",
         "price": "400.00",
         "status": "1"
+      },
+      "Prasads Multiplex: Hyderabad|20261223|259947| EXECUTIVE + 3D Glass": {
+        "venue": "Prasads Multiplex: Hyderabad",
+        "time": "08:00 AM",
+        "date": "20261223",
+        "screen": "Infinity Vision 3D",
+        "cat": " EXECUTIVE + 3D Glass",
+        "price": "325.00",
+        "status": "3"
       }
     },
     "dates": {
