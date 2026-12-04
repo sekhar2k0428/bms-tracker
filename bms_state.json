@@ -441,14 +441,7 @@
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "BOOKABLE",
-      "20261223": "AVAILABLE",
-      "20261204": "NOT_OPEN",
-      "20261205": "NOT_OPEN",
-      "20261206": "NOT_OPEN",
-      "20261207": "NOT_OPEN",
-      "20261208": "NOT_OPEN",
-      "20261209": "NOT_OPEN",
-      "20261210": "NOT_OPEN"
+      "20261223": "AVAILABLE"
     },
     "initialized": true
   },
@@ -461,14 +454,7 @@
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "BOOKABLE",
-      "20261223": "AVAILABLE",
-      "20261204": "NOT_OPEN",
-      "20261205": "NOT_OPEN",
-      "20261206": "NOT_OPEN",
-      "20261207": "NOT_OPEN",
-      "20261208": "NOT_OPEN",
-      "20261209": "NOT_OPEN",
-      "20261210": "NOT_OPEN"
+      "20261223": "AVAILABLE"
     },
     "initialized": true
   },
@@ -680,14 +666,7 @@
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "BOOKABLE",
-      "20261223": "AVAILABLE",
-      "20261204": "NOT_OPEN",
-      "20261205": "NOT_OPEN",
-      "20261206": "NOT_OPEN",
-      "20261207": "NOT_OPEN",
-      "20261208": "NOT_OPEN",
-      "20261209": "NOT_OPEN",
-      "20261210": "NOT_OPEN"
+      "20261223": "AVAILABLE"
     },
     "initialized": true
   }
