@@ -436,8 +436,8 @@
     },
     "dates": {
       "20261217": "AVAILABLE",
-      "20261218": "BOOKABLE",
-      "20261219": "AVAILABLE",
+      "20261218": "AVAILABLE",
+      "20261219": "BOOKABLE",
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "AVAILABLE",
@@ -449,8 +449,8 @@
     "shows": {},
     "dates": {
       "20261217": "AVAILABLE",
-      "20261218": "BOOKABLE",
-      "20261219": "AVAILABLE",
+      "20261218": "AVAILABLE",
+      "20261219": "BOOKABLE",
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "AVAILABLE",
@@ -530,7 +530,7 @@
         "screen": "PCX Screen",
         "cat": "GOLD + 3D GlassL",
         "price": "400.00",
-        "status": "0"
+        "status": "1"
       },
       "Prasads Multiplex: Hyderabad|20261217|259082| EXECUTIVE + 3D Glass": {
         "venue": "Prasads Multiplex: Hyderabad",
@@ -679,8 +679,8 @@
     },
     "dates": {
       "20261217": "AVAILABLE",
-      "20261218": "BOOKABLE",
-      "20261219": "AVAILABLE",
+      "20261218": "AVAILABLE",
+      "20261219": "BOOKABLE",
       "20261220": "AVAILABLE",
       "20261221": "AVAILABLE",
       "20261222": "AVAILABLE",
