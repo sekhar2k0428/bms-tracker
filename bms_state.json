@@ -469,6 +469,15 @@
         "price": "325.00",
         "status": "1"
       },
+      "Prasads Multiplex: Hyderabad|20261217|259273|GOLD + 3D GlassL": {
+        "venue": "Prasads Multiplex: Hyderabad",
+        "time": "08:00 AM",
+        "date": "20261217",
+        "screen": "PCX Screen",
+        "cat": "GOLD + 3D GlassL",
+        "price": "400.00",
+        "status": "1"
+      },
       "Prasads Multiplex: Hyderabad|20261217|259278| EXECUTIVE + 3D Glass": {
         "venue": "Prasads Multiplex: Hyderabad",
         "time": "08:00 AM",
@@ -539,7 +548,7 @@
         "screen": "PCX Screen",
         "cat": "GOLD + 3D GlassL",
         "price": "400.00",
-        "status": "0"
+        "status": "1"
       },
       "Prasads Multiplex: Hyderabad|20261217|259083| EXECUTIVE + 3D Glass": {
         "venue": "Prasads Multiplex: Hyderabad",
