@@ -435,7 +435,7 @@
       }
     },
     "dates": {
-      "20261217": "AVAILABLE",
+      "20261217": "BOOKABLE",
       "20261218": "AVAILABLE",
       "20261219": "AVAILABLE",
       "20261220": "BOOKABLE",
@@ -448,7 +448,7 @@
   "e50721a91a": {
     "shows": {},
     "dates": {
-      "20261217": "AVAILABLE",
+      "20261217": "BOOKABLE",
       "20261218": "AVAILABLE",
       "20261219": "AVAILABLE",
       "20261220": "BOOKABLE",
@@ -461,7 +461,7 @@
   "a008334ebb": {
     "shows": {},
     "dates": {
-      "20261217": "AVAILABLE",
+      "20261217": "BOOKABLE",
       "20261218": "AVAILABLE",
       "20261219": "AVAILABLE",
       "20261220": "BOOKABLE",
