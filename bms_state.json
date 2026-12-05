@@ -437,12 +437,11 @@
     "dates": {
       "20261217": "AVAILABLE",
       "20261218": "AVAILABLE",
-      "20261219": "BOOKABLE",
-      "20261220": "AVAILABLE",
-      "20261221": "AVAILABLE",
+      "20261219": "AVAILABLE",
+      "20261220": "BOOKABLE",
+      "20261221": "BOOKABLE",
       "20261222": "AVAILABLE",
-      "20261223": "AVAILABLE",
-      "20261224": "NOT_OPEN"
+      "20261223": "BOOKABLE"
     },
     "initialized": true
   },
@@ -451,45 +450,24 @@
     "dates": {
       "20261217": "AVAILABLE",
       "20261218": "AVAILABLE",
-      "20261219": "BOOKABLE",
-      "20261220": "AVAILABLE",
-      "20261221": "AVAILABLE",
+      "20261219": "AVAILABLE",
+      "20261220": "BOOKABLE",
+      "20261221": "BOOKABLE",
       "20261222": "AVAILABLE",
-      "20261223": "AVAILABLE",
-      "20261224": "NOT_OPEN"
+      "20261223": "BOOKABLE"
     },
     "initialized": true
   },
   "a008334ebb": {
-    "shows": {
-      "Prasads Multiplex: Hyderabad|20261218|259309|EXECUTIVE": {
-        "venue": "Prasads Multiplex: Hyderabad",
-        "time": "11:30 AM",
-        "date": "20261218",
-        "screen": "PCX HDR by BARCO",
-        "cat": "EXECUTIVE",
-        "price": "295.00",
-        "status": "0"
-      },
-      "Prasads Multiplex: Hyderabad|20261219|259413|EXECUTIVE": {
-        "venue": "Prasads Multiplex: Hyderabad",
-        "time": "11:30 AM",
-        "date": "20261219",
-        "screen": "PCX HDR by BARCO",
-        "cat": "EXECUTIVE",
-        "price": "295.00",
-        "status": "0"
-      }
-    },
+    "shows": {},
     "dates": {
       "20261217": "AVAILABLE",
       "20261218": "AVAILABLE",
-      "20261219": "BOOKABLE",
-      "20261220": "AVAILABLE",
-      "20261221": "AVAILABLE",
+      "20261219": "AVAILABLE",
+      "20261220": "BOOKABLE",
+      "20261221": "BOOKABLE",
       "20261222": "AVAILABLE",
-      "20261223": "AVAILABLE",
-      "20261224": "NOT_OPEN"
+      "20261223": "BOOKABLE"
     },
     "initialized": true
   }
