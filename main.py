@@ -392,7 +392,7 @@ def matches_filters(show: dict, watch: dict) -> bool:
     screen_filter = (watch.get("screen") or "").strip()
     if screen_filter:
         keywords = [k.strip().lower() for k in screen_filter.split(",") if k.strip()]
-        haystack = f"{show['screen']} {show['format']} {show['venue_name']}".lower()
+        haystack = f"{show['screen']} {show['format']}".lower()
         if not any(kw in haystack for kw in keywords):
             return False
 
