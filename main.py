@@ -473,7 +473,8 @@ def collect_all_shows_for_movie(base_url: str, date_override: str = "") -> tuple
 
     movie_slug = movie_slug_from_url(base_url)
     refs = discover_event_refs(region_slug, movie_slug, base_event_code)
-    target_date = (date_override or explicit_date or "").replace("-", "").strip()
+    raw_dates = (date_override or explicit_date or "").replace("-", "").strip()
+    target_dates = [d.strip() for d in raw_dates.split(",") if d.strip()]
     today_ist = datetime.now(IST).strftime("%Y%m%d")
 
     all_shows: list[dict] = []
@@ -481,15 +482,15 @@ def collect_all_shows_for_movie(base_url: str, date_override: str = "") -> tuple
 
     for ref in refs:
         ecode = ref["code"]
-        probe_date = target_date or today_ist
+        probe_date = target_dates[0] if target_dates else today_ist
         probe_url = f"{BMS_BASE}/movies/{region_slug}/{movie_slug}/buytickets/{ecode}/{probe_date}"
         probe_state = extract_initial_state(fetch_html(probe_url))
         if not probe_state:
             continue
 
         open_dates = collect_open_date_codes(probe_state)
-        if target_date:
-            dates_to_check = [target_date] if target_date in open_dates else []
+        if target_dates:
+            dates_to_check = [d for d in target_dates if d in open_dates]
         else:
             dates_to_check = sorted(d for d in open_dates if d >= today_ist)
 
